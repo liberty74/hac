@@ -1,0 +1,7 @@
+{
+  "spoiled_threshold": 0.995,
+  "mode": "conservative_edible",
+  "interpretation": "sigmoid = P(inedible); spoiled if score >= spoiled_threshold",
+  "min_spoiled_recall": 0.5,
+  "status": "ok"
+}
